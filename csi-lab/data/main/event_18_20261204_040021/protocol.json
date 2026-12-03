@@ -1,0 +1,1 @@
+{"event": 18, "condition": "조명 변경", "event_seconds": 80, "lighting": "전체 켜짐 → 전체 꺼짐 → 전체 켜짐", "run_order": "조명 변경 5회 연속"}

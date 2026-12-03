@@ -1,0 +1,52 @@
+[
+  {
+    "folder": "event_08_20261204_040756",
+    "label": "walk",
+    "predicted": "walk"
+  },
+  {
+    "folder": "event_09_20261204_040922",
+    "label": "walk",
+    "predicted": "walk"
+  },
+  {
+    "folder": "event_12_20261204_041627",
+    "label": "empty",
+    "predicted": "empty"
+  },
+  {
+    "folder": "event_14_20261204_041754",
+    "label": "empty",
+    "predicted": "empty"
+  },
+  {
+    "folder": "event_17_20261204_041048",
+    "label": "walk",
+    "predicted": "walk"
+  },
+  {
+    "folder": "event_19_20261204_041919",
+    "label": "empty",
+    "predicted": "empty"
+  },
+  {
+    "folder": "event_20_20261204_041215",
+    "label": "walk",
+    "predicted": "walk"
+  },
+  {
+    "folder": "event_22_20261204_041342",
+    "label": "walk",
+    "predicted": "walk"
+  },
+  {
+    "folder": "event_23_20261204_042046",
+    "label": "empty",
+    "predicted": "empty"
+  },
+  {
+    "folder": "event_24_20261204_042212",
+    "label": "empty",
+    "predicted": "empty"
+  }
+]

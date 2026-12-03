@@ -1,0 +1,1 @@
+{"event": 1, "condition": "카메라 가림", "event_seconds": 80, "planned_occlusion": "화면 왼쪽 절반", "run_order": "카메라 가림 5회 연속"}

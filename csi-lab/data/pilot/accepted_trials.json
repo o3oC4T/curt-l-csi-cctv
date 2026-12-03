@@ -1,0 +1,32 @@
+[
+  {
+    "condition": "정상",
+    "trial": 1,
+    "folder": "normal_20261204_015153/normal_01"
+  },
+  {
+    "condition": "정상",
+    "trial": 2,
+    "folder": "normal_20261204_015153/normal_02"
+  },
+  {
+    "condition": "보행",
+    "trial": 1,
+    "folder": "walk_01_retake_20261204_020428"
+  },
+  {
+    "condition": "보행",
+    "trial": 2,
+    "folder": "walk_02_20261204_020607"
+  },
+  {
+    "condition": "의자 이동",
+    "trial": 1,
+    "folder": "chair_01_retake_20261204_021539"
+  },
+  {
+    "condition": "의자 이동",
+    "trial": 2,
+    "folder": "chair_02_restart_20261204_021825"
+  }
+]

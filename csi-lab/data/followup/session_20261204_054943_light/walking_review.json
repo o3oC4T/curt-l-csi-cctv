@@ -1,0 +1,12 @@
+{
+  "confirmed_motion_repeats": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "display_gain": 7,
+  "basis": "보행 구간의 원본 영상에서 검수용 표시 밝기만 7배로 조정하여 회차별 이동 윤곽 확인. 분류 입력은 원본 사용.",
+  "source_session": "session_20261204_054943_light"
+}

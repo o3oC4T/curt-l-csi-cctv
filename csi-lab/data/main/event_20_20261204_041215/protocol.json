@@ -1,0 +1,1 @@
+{"event": 20, "condition": "보행 후 복귀", "event_seconds": 80, "protocol_action": "동일 경로 보행 후 35초 이내 퇴장", "run_order": "보행 후 복귀 5회 연속"}

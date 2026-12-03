@@ -1,0 +1,83 @@
+{
+  "trial": "02_chair_02",
+  "quality": {
+    "rx_hz": 90.78333333333333,
+    "video_hz": 29.958333333333332,
+    "rx_max_gap": 0.03017860000001349,
+    "video_max_gap": 0.06454610000000116,
+    "malformed": 0
+  },
+  "packets": 10894,
+  "frames": 3595,
+  "full_quality_passed": true,
+  "cue_max_error_s": 0.0008434000000008268,
+  "seq_skips": 15,
+  "calibration_blocks": [
+    {
+      "rx_hz": 90.8,
+      "video_hz": 30.0,
+      "rx_max_gap": 0.02150079999999832,
+      "video_max_gap": 0.04859020000000669,
+      "malformed": 0
+    },
+    {
+      "rx_hz": 91.0,
+      "video_hz": 30.0,
+      "rx_max_gap": 0.03017860000001349,
+      "video_max_gap": 0.0485942000000108,
+      "malformed": 0
+    },
+    {
+      "rx_hz": 90.6,
+      "video_hz": 29.9,
+      "rx_max_gap": 0.02391299999999319,
+      "video_max_gap": 0.04878630000000328,
+      "malformed": 0
+    }
+  ],
+  "calibration_levels": [
+    [
+      2.1483380794525146,
+      11.083839416503906
+    ],
+    [
+      1.9228731393814087,
+      11.074291229248047
+    ],
+    [
+      1.9116038084030151,
+      11.056134223937988
+    ]
+  ],
+  "persistent": true,
+  "gate": true,
+  "reclassification_at_90": null,
+  "jev_response_phase": "decision",
+  "predictions": {
+    "no_action": {
+      "action": "관찰 유지",
+      "updated": false,
+      "predictions": [
+        "empty",
+        "walk"
+      ]
+    },
+    "fixed": {
+      "action": "기준 재보정 검토",
+      "updated": true,
+      "predictions": [
+        "empty",
+        "walk"
+      ]
+    },
+    "jev": {
+      "action": "기준 재보정 검토",
+      "updated": true,
+      "predictions": [
+        "empty",
+        "walk"
+      ]
+    }
+  },
+  "decision_input_matches_recording": true
+}

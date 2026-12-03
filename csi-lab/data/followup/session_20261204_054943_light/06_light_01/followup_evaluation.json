@@ -1,0 +1,83 @@
+{
+  "trial": "06_light_01",
+  "quality": {
+    "rx_hz": 90.80833333333334,
+    "video_hz": 12.166666666666666,
+    "rx_max_gap": 0.02762670000000078,
+    "video_max_gap": 0.23946979999999485,
+    "malformed": 0
+  },
+  "packets": 10897,
+  "frames": 1460,
+  "full_quality_passed": false,
+  "cue_max_error_s": 0.0006979999999998654,
+  "seq_skips": 12,
+  "calibration_blocks": [
+    {
+      "rx_hz": 90.7,
+      "video_hz": 8.4,
+      "rx_max_gap": 0.021632199999999102,
+      "video_max_gap": 0.12854160000000547,
+      "malformed": 0
+    },
+    {
+      "rx_hz": 90.7,
+      "video_hz": 8.3,
+      "rx_max_gap": 0.025419599999992215,
+      "video_max_gap": 0.12863639999999066,
+      "malformed": 0
+    },
+    {
+      "rx_hz": 90.8,
+      "video_hz": 8.3,
+      "rx_max_gap": 0.022063500000001568,
+      "video_max_gap": 0.12867310000000032,
+      "malformed": 0
+    }
+  ],
+  "calibration_levels": [
+    [
+      1.479837417602539,
+      172.69937133789062
+    ],
+    [
+      1.4021364450454712,
+      172.64691162109375
+    ],
+    [
+      1.4985846281051636,
+      172.61929321289062
+    ]
+  ],
+  "persistent": true,
+  "gate": false,
+  "reclassification_at_90": "조명 변경",
+  "jev_response_phase": "decision",
+  "predictions": {
+    "no_action": {
+      "action": "관찰 유지",
+      "updated": false,
+      "predictions": [
+        "empty",
+        "empty"
+      ]
+    },
+    "fixed": {
+      "action": "추가 관찰",
+      "updated": false,
+      "predictions": [
+        "empty",
+        "empty"
+      ]
+    },
+    "jev": {
+      "action": "추가 관찰",
+      "updated": false,
+      "predictions": [
+        "empty",
+        "empty"
+      ]
+    }
+  },
+  "decision_input_matches_recording": true
+}

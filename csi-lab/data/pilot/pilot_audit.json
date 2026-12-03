@@ -1,0 +1,279 @@
+[
+  {
+    "condition": "기준",
+    "trial": 0,
+    "folder": "baseline_20261204_012340",
+    "frames": 36001,
+    "seconds": 1200.014,
+    "malformed": 0,
+    "other": 0,
+    "valid": 108993,
+    "rate": 90.83,
+    "max_frame_gap_ms": 95.1,
+    "max_csi_gap_ms": 37.5,
+    "missing_ids": 98,
+    "non_increasing_ids": 0,
+    "active_bins": 51,
+    "flags": {
+      "0": 110809
+    },
+    "phases": {
+      "pre": {
+        "csi": 2.24,
+        "video": 0.44,
+        "motion95": 0.62
+      },
+      "move": {
+        "csi": 2.21,
+        "video": 0.84,
+        "motion95": 0.64
+      },
+      "post": {
+        "csi": 2.22,
+        "video": 0.98,
+        "motion95": 0.64
+      },
+      "late": {
+        "csi": 2.24,
+        "video": 1.15,
+        "motion95": 0.64
+      }
+    }
+  },
+  {
+    "condition": "정상",
+    "trial": 1,
+    "folder": "normal_20261204_015153/normal_01",
+    "frames": 2402,
+    "seconds": 80.017,
+    "malformed": 0,
+    "other": 0,
+    "valid": 7265,
+    "rate": 90.79,
+    "max_frame_gap_ms": 96.0,
+    "max_csi_gap_ms": 27.8,
+    "missing_ids": 9,
+    "non_increasing_ids": 0,
+    "active_bins": 51,
+    "flags": {
+      "0": 7719
+    },
+    "phases": {
+      "pre": {
+        "csi": 1.66,
+        "video": 0.58,
+        "motion95": 0.81
+      },
+      "move": {
+        "csi": 1.71,
+        "video": 1.09,
+        "motion95": 0.8
+      },
+      "post": {
+        "csi": 1.62,
+        "video": 1.35,
+        "motion95": 0.8
+      },
+      "late": {
+        "csi": 1.67,
+        "video": 1.56,
+        "motion95": 0.81
+      }
+    }
+  },
+  {
+    "condition": "정상",
+    "trial": 2,
+    "folder": "normal_20261204_015153/normal_02",
+    "frames": 2402,
+    "seconds": 80.017,
+    "malformed": 1,
+    "other": 0,
+    "valid": 7271,
+    "rate": 90.87,
+    "max_frame_gap_ms": 80.8,
+    "max_csi_gap_ms": 23.5,
+    "missing_ids": 3,
+    "non_increasing_ids": 0,
+    "active_bins": 51,
+    "flags": {
+      "0": 7725
+    },
+    "phases": {
+      "pre": {
+        "csi": 1.69,
+        "video": 0.54,
+        "motion95": 0.61
+      },
+      "move": {
+        "csi": 1.74,
+        "video": 0.5,
+        "motion95": 0.61
+      },
+      "post": {
+        "csi": 1.77,
+        "video": 0.63,
+        "motion95": 0.61
+      },
+      "late": {
+        "csi": 1.78,
+        "video": 0.74,
+        "motion95": 0.61
+      }
+    }
+  },
+  {
+    "condition": "보행",
+    "trial": 1,
+    "folder": "walk_01_retake_20261204_020428",
+    "frames": 1742,
+    "seconds": 58.017,
+    "malformed": 0,
+    "other": 1,
+    "valid": 5274,
+    "rate": 90.9,
+    "max_frame_gap_ms": 81.7,
+    "max_csi_gap_ms": 48.3,
+    "missing_ids": 0,
+    "non_increasing_ids": 0,
+    "active_bins": 51,
+    "flags": {
+      "0": 6183
+    },
+    "phases": {
+      "pre": {
+        "csi": 1.78,
+        "video": 0.42,
+        "motion95": 0.61
+      },
+      "move": {
+        "csi": 2.23,
+        "video": 0.6,
+        "motion95": 7.45
+      },
+      "post": {
+        "csi": 1.91,
+        "video": 0.74,
+        "motion95": 0.62
+      }
+    }
+  },
+  {
+    "condition": "보행",
+    "trial": 2,
+    "folder": "walk_02_20261204_020607",
+    "frames": 1742,
+    "seconds": 58.017,
+    "malformed": 0,
+    "other": 0,
+    "valid": 5273,
+    "rate": 90.89,
+    "max_frame_gap_ms": 82.1,
+    "max_csi_gap_ms": 25.2,
+    "missing_ids": 1,
+    "non_increasing_ids": 0,
+    "active_bins": 51,
+    "flags": {
+      "0": 6182
+    },
+    "phases": {
+      "pre": {
+        "csi": 1.66,
+        "video": 0.54,
+        "motion95": 0.78
+      },
+      "move": {
+        "csi": 1.99,
+        "video": 0.72,
+        "motion95": 7.06
+      },
+      "post": {
+        "csi": 1.78,
+        "video": 0.64,
+        "motion95": 0.78
+      }
+    }
+  },
+  {
+    "condition": "의자 이동",
+    "trial": 1,
+    "folder": "chair_01_retake_20261204_021539",
+    "frames": 2492,
+    "seconds": 83.026,
+    "malformed": 0,
+    "other": 0,
+    "valid": 7540,
+    "rate": 90.81,
+    "max_frame_gap_ms": 81.9,
+    "max_csi_gap_ms": 27.8,
+    "missing_ids": 7,
+    "non_increasing_ids": 0,
+    "active_bins": 51,
+    "flags": {
+      "0": 8358
+    },
+    "phases": {
+      "pre": {
+        "csi": 1.63,
+        "video": 0.43,
+        "motion95": 0.62
+      },
+      "move": {
+        "csi": 2.2,
+        "video": 6.84,
+        "motion95": 3.95
+      },
+      "post": {
+        "csi": 2.11,
+        "video": 6.81,
+        "motion95": 0.62
+      },
+      "late": {
+        "csi": 2.11,
+        "video": 6.83,
+        "motion95": 0.62
+      }
+    }
+  },
+  {
+    "condition": "의자 이동",
+    "trial": 2,
+    "folder": "chair_02_restart_20261204_021825",
+    "frames": 2492,
+    "seconds": 83.023,
+    "malformed": 0,
+    "other": 1,
+    "valid": 7544,
+    "rate": 90.87,
+    "max_frame_gap_ms": 81.4,
+    "max_csi_gap_ms": 32.2,
+    "missing_ids": 4,
+    "non_increasing_ids": 0,
+    "active_bins": 51,
+    "flags": {
+      "0": 8361
+    },
+    "phases": {
+      "pre": {
+        "csi": 1.75,
+        "video": 0.56,
+        "motion95": 0.8
+      },
+      "move": {
+        "csi": 2.03,
+        "video": 5.35,
+        "motion95": 4.06
+      },
+      "post": {
+        "csi": 1.71,
+        "video": 5.4,
+        "motion95": 0.8
+      },
+      "late": {
+        "csi": 2.06,
+        "video": 5.47,
+        "motion95": 0.81
+      }
+    }
+  }
+]

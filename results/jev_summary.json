@@ -1,0 +1,68 @@
+{
+  "n": 25,
+  "agreements": 22,
+  "requested_model": "jev-latest",
+  "returned_model_counts": {
+    "jev-1.14.0": 25
+  },
+  "fixed_counts": {
+    "관찰 유지": 11,
+    "추가 관찰": 10,
+    "기준 재보정 검토": 4,
+    "재학습 검토": 0
+  },
+  "jev_counts": {
+    "관찰 유지": 10,
+    "추가 관찰": 9,
+    "기준 재보정 검토": 6,
+    "재학습 검토": 0
+  },
+  "disagreements": [
+    {
+      "event": 3,
+      "condition": "의자 배치 변경",
+      "fixed": "관찰 유지",
+      "jev": "추가 관찰",
+      "jev_confidence": 0.24
+    },
+    {
+      "event": 15,
+      "condition": "조명 변경",
+      "fixed": "추가 관찰",
+      "jev": "기준 재보정 검토",
+      "jev_confidence": 0.28
+    },
+    {
+      "event": 25,
+      "condition": "조명 변경",
+      "fixed": "추가 관찰",
+      "jev": "기준 재보정 검토",
+      "jev_confidence": 0.33
+    }
+  ],
+  "median_jev_confidence": 0.43,
+  "median_api_roundtrip_s": 0.18847464699865668,
+  "sum_api_roundtrip_s": 4.9175109319985495,
+  "fixed_timing": {
+    "python": "3.12.3",
+    "platform": "Linux",
+    "states_per_pass": 25,
+    "passes_per_batch": 10000,
+    "batch_seconds": [
+      0.012560938001115574,
+      0.012239430001500295,
+      0.012004770997009473,
+      0.011942384000576567,
+      0.011851268998725573,
+      0.011695601002429612,
+      0.012439766000170493
+    ],
+    "median_batch_us_per_state": 0.04801908398803789
+  },
+  "input_tokens": 32296,
+  "output_tokens": 1583,
+  "input_usd_per_million": "0.042",
+  "output_usd_per_million": "0",
+  "estimated_api_usage_usd": "0.001356432",
+  "price_source": "https://help.typesafe.ai/articles/5187202169-how-much-does-jev-cost"
+}

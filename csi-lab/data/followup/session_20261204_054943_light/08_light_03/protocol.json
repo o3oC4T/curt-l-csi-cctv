@@ -1,0 +1,26 @@
+{
+  "order": 8,
+  "condition": "light",
+  "repeat": 3,
+  "radio_gap_m": 2,
+  "chair_displacement_m": 0,
+  "event_seconds": 120,
+  "empty_window_s": [
+    90,
+    105
+  ],
+  "walk_window_s": [
+    105,
+    120
+  ],
+  "baseline_s": [
+    5,
+    18
+  ],
+  "calibration_window_s": [
+    60,
+    90
+  ],
+  "decision_s": 60,
+  "walk_instruction": "one round trip"
+}

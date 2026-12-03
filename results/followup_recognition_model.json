@@ -1,0 +1,109 @@
+{
+  "created_utc": "2026-12-03T20:24:28.026427+00:00",
+  "features": [
+    "csi_reference_p95",
+    "csi_step_p95",
+    "video_reference_p95",
+    "video_step_p95"
+  ],
+  "labels": [
+    "empty",
+    "walk"
+  ],
+  "centers": [
+    [
+      3.579184651374817,
+      5.438716173171997,
+      0.8051504492759705,
+      0.6036675274372101
+    ],
+    [
+      4.694605350494385,
+      5.868504524230957,
+      29.92532253265381,
+      28.771050453186035
+    ]
+  ],
+  "scale": [
+    0.5602195925021181,
+    0.23389670437175933,
+    14.592369543908337,
+    14.188781028182698
+  ],
+  "training": [
+    {
+      "folder": "normal_20261204_015153/normal_01",
+      "label": "empty",
+      "features": [
+        3.6538424491882324,
+        5.568847179412842,
+        1.130468726158142,
+        0.6865451335906982
+      ]
+    },
+    {
+      "folder": "normal_20261204_015153/normal_02",
+      "label": "empty",
+      "features": [
+        3.5045268535614014,
+        5.308585166931152,
+        0.47983217239379883,
+        0.5207899212837219
+      ]
+    },
+    {
+      "folder": "walk_01_retake_20261204_020428",
+      "label": "walk",
+      "features": [
+        4.68856143951416,
+        5.879560947418213,
+        31.258159637451172,
+        31.207321166992188
+      ]
+    },
+    {
+      "folder": "walk_02_20261204_020607",
+      "label": "walk",
+      "features": [
+        4.700649261474609,
+        5.857448101043701,
+        28.592485427856445,
+        26.334779739379883
+      ]
+    }
+  ],
+  "alarm_thresholds": [
+    14.613196468353271,
+    2.2613252314814813
+  ],
+  "calibration_quality": {
+    "min_csi_hz": 70,
+    "min_video_hz": 20,
+    "max_gap_seconds": 0.5,
+    "max_malformed": 0
+  },
+  "source_reference_seconds": [
+    5,
+    18
+  ],
+  "conditional_reference_seconds": [
+    60,
+    90
+  ],
+  "evaluation_windows_seconds": [
+    [
+      90,
+      105
+    ],
+    [
+      105,
+      120
+    ]
+  ],
+  "policy": {
+    "관찰 유지": "Keep the original reference.",
+    "추가 관찰": "Observe 30 s and reroute with the same frozen five-way classifier. Use the 20–35 s action and 68–90 s post-action windows. Only a recalibration-review result can trigger a reference update.",
+    "기준 재보정 검토": "Use the new empty reference only if each block passes reception quality and one sensor exceeds its original alarm threshold in all three disjoint 10 s blocks.",
+    "재학습 검토": "Flag for independent retraining, keep the initial recognizer; no training on test windows."
+  }
+}
